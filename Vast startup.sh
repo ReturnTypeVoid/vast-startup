@@ -14,9 +14,9 @@ wget https://github.com/praetorian-inc/Hob0Rules/raw/master/hob064.rule -O rules
 wget http://downloads.skullsecurity.org/passwords/rockyou.txt.bz2 -O /tmp/rockyou.txt.bz2
 7z x /tmp/rockyou.txt.bz2 -owordlists/
 rm /tmp/rockyou.txt.bz2
-wget https://download.weakpass.com/wordlists/1927/cyclone.hashesorg.hashkiller.combined.txt.7z -O /tmp/cyclone.hashesorg.hashkiller.combined.txt.7z
-7z x /tmp/cyclone.hashesorg.hashkiller.combined.txt.7z -owordlists/
-rm /tmp/cyclone.hashesorg.hashkiller.combined.txt.7z
+# wget https://download.weakpass.com/wordlists/1927/cyclone.hashesorg.hashkiller.combined.txt.7z -O /tmp/cyclone.hashesorg.hashkiller.combined.txt.7z
+# 7z x /tmp/cyclone.hashesorg.hashkiller.combined.txt.7z -owordlists/
+# rm /tmp/cyclone.hashesorg.hashkiller.combined.txt.7z
 
 # Hashcat install (latest release from source)
 TAG=$(wget -qO- https://api.github.com/repos/hashcat/hashcat/releases/latest | grep tag_name | cut -d '"' -f4)
